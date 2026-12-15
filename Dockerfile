@@ -15,6 +15,7 @@ RUN apk add \
         python3 \
         py3-requests \
         py3-boto3 \
+        py3-pydantic \
         aws-cli \
         iptables \
         iproute2 \
