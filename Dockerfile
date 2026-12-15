@@ -1,4 +1,4 @@
-FROM docker:29.7.2-alpine3.24
+FROM docker:29.10.2-alpine3.25
 
 COPY --from=golang:1.27.3-alpine3.24 /usr/local/go /usr/local/go
 ENV PATH=/usr/local/go/bin:$PATH \
